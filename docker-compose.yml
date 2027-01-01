@@ -88,7 +88,7 @@ services:
     restart: unless-stopped
 
   mimir:
-    image: grafana/mimir:3.0.2@sha256:4231caf9be780e5d9113449e57a0258d388124aca74c0a14b9cf8857e23aad76
+    image: grafana/mimir:3.2.8@sha256:4844fa59220be9f433bad70593460dd1051fbd2496397cc3ad8b1844fbff5d29
     ports:
       - "9009:9009"
     volumes:
